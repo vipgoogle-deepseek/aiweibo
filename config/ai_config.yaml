@@ -1,0 +1,22 @@
+ai_models:
+  primary:
+    provider: "openai"
+    model: "gpt-4"
+    api_key: "${OPENAI_API_KEY}"
+  
+  fallback:
+    provider: "baidu"
+    model: "ERNIE-Bot"
+    api_key: "${BAIDU_API_KEY}"
+
+weibo:
+  update_interval: 3600
+  max_topics: 50
+
+report:
+  format: "json"
+  output_dir: "./reports"
+
+logging:
+  level: "INFO"
+  file: "./logs/aiweibo.log"
